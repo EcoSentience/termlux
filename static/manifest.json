@@ -1,0 +1,17 @@
+{
+	"name": "termlux",
+	"short_name": "termlux",
+	"description": "A Terminal Luxe console for OpenClaw agents",
+	"start_url": "/",
+	"display": "standalone",
+	"background_color": "#0a0a0c",
+	"theme_color": "#0a0a0c",
+	"orientation": "any",
+	"icons": [
+		{
+			"src": "/favicon.svg",
+			"sizes": "64x64",
+			"type": "image/svg+xml"
+		}
+	]
+}
